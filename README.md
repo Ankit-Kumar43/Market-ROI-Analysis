@@ -62,7 +62,8 @@ Key techniques used: `GROUP BY`, `CASE WHEN` bucketing, `NULLIF()` to prevent di
 
 ## 📈 Dashboard
 
-![Dashboard Overview](screenshots/dashboard_overview.png)
+<img width="1375" height="737" alt="market roi" src="https://github.com/user-attachments/assets/0a4d9344-647b-49f9-8c91-92639848677f" />
+
 
 **Visuals included:**
 - Sum of `product_sale` by influence category and platform (clustered bar)
@@ -70,7 +71,6 @@ Key techniques used: `GROUP BY`, `CASE WHEN` bucketing, `NULLIF()` to prevent di
 - Sum of `total_sales` by Year and Month (line trend)
 - KPI cards: Total Sales, Total Engagement, Total Reach
 
-*(Add your own screenshots to the `screenshots/` folder and update the image paths above.)*
 
 ---
 
